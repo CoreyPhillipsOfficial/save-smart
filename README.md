@@ -1,46 +1,47 @@
-# Save-Smart[(License: MIT)](https://img.shields.io/badge/License-MIT-yellow.svg)
-## Description
-Save-Smart is a user-friendly and efficient financial management tool designed to empower individuals with the ability to take control of their personal finances. Motivated by the desire to promote financial responsibility and savings, we built this project to provide a comprehensive solution for tracking expenses, setting savings goals, and gaining insights into your spending habits.
-## Table of Contents
-- [Installation](#installation)
-- [Usage](#usage)
-- [License](#license)
-- [Contributing](#contributing)
-- [Tests](#tests)
-## Installation
-To install Save-Smart. folllow these steps:
-1. Clone the repository to your local machine using this command:
-```
-git clone <repository_url>
-```
-2. Navigate to the project directory:
-```
-cd Save-Smart
-```
-3. Install the project dependencies using npm:
-```
-npm install
-```
-## Usage
-Save-Smart is designed to help you manage your savings more efficiently. You can use it track your expenses, set savings goals, and get insights into your financial habits.
-- Expense Tracking: Use the application to log your daily expenses.
-- Savings goals: Set and track your savings goals, wheather its for a vacation, a new car, or a rainy-day fund.
-- Financial insights: Get valuable insights into your spending patterns, helping you make more informed financial decisions.
+# Save Smart
+
+A 2023 collaborative prototype for tracking savings goals. It uses Express, Handlebars, Sequelize, and MySQL.
+
+## What it includes
+
+- Account registration and sign-in.
+- Savings goal creation and goal views.
+- A balance update screen.
+
+This remains a prototype. Goal balance updates now validate input and are scoped to the signed-in user's goals. Review the rest of the app before production use.
+
+## Run locally
+
+1. Create a dedicated MySQL database named `saveSmart_db`.
+2. Clone the repository and install dependencies:
+
+   ~~~bash
+   git clone https://github.com/CoreyPhillipsOfficial/save-smart.git
+   cd save-smart
+   npm install
+   ~~~
+
+3. Create a `.env` file in the repository root with these values for your local database:
+
+   ~~~text
+   DB_NAME=saveSmart_db
+   DB_USERNAME=your_mysql_user
+   DB_PASSWORD=your_mysql_password
+   SESSION_SECRET=choose_a_long_random_value
+   ~~~
+
+4. Run `npm start` and open `http://localhost:3001`.
+
+The included `config/schema.sql` drops any existing database named `saveSmart_db`. Review it before running it.
+
+## Checks
+
+Run `npm test` for the goal balance regression tests.
+
+## Contributors
+
+This was a team project. See the [repository contributors](https://github.com/CoreyPhillipsOfficial/save-smart/graphs/contributors) for the full history.
+
 ## License
-**This is under the MIT License**
-## Contributing
-We welcome contributions to improve Save-Smart. If you'd like to contribute, please follow these steps:
-1. Fork the project on GitHub.
-2. Create a new branch with a descriptive name for your feature or bug fix.
-3. Make your changes and ensure they are well-documented.
-4. Test your changes thoroughly.
-5. Create a pull request to merge your changes into the main project.
-Tests
-## Questions for me?
-If you have any questions or need further assistance, feel free to reach out to us. You can contact us through our GitHub profiles or the project repository.
-## Github Profile
-[Ro](https://github.com/rodolfoespinosa01)
-[stasbaz](https://github.com/stasbaz)
-[CoreyPhillipsOfficial](https://github.com/CoreyPhillipsOfficial)
-[Ayman](https://github.com/sharktank3800)
-## [Project repo](https://github.com/CoreyPhillipsOfficial/save-smart)
+
+MIT. See [LICENSE](LICENSE).
