@@ -8,7 +8,7 @@ A 2023 collaborative prototype for tracking savings goals. It uses Express, Hand
 - Savings goal creation and goal views.
 - A balance update screen.
 
-This is a prototype. The goal update route needs an authorization and input-validation review before deployment. There is no automated test suite configured.
+This remains a prototype. Goal balance updates now validate input and are scoped to the signed-in user's goals. Review the rest of the app before production use.
 
 ## Run locally
 
@@ -33,6 +33,10 @@ This is a prototype. The goal update route needs an authorization and input-vali
 4. Run `npm start` and open `http://localhost:3001`.
 
 The included `config/schema.sql` drops any existing database named `saveSmart_db`. Review it before running it.
+
+## Checks
+
+Run `npm test` for the goal balance regression tests.
 
 ## Contributors
 
